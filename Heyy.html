@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Raksha ❤️</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  text-align: center;
+  color: white;
+  overflow: hidden;
+  background: linear-gradient(-45deg, #ff6a88, #ff99ac, #6a11cb, #2575fc);
+  background-size: 400% 400%;
+  animation: gradientBG 15s ease infinite;
+}
+
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.container {
+  position: relative;
+  top: 20vh;
+  padding: 20px;
+}
+
+h1 {
+  font-size: 3em;
+  color: gold;
+  text-shadow: 0 0 20px gold, 0 0 40px pink;
+  animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+  from { text-shadow: 0 0 15px gold; }
+  to { text-shadow: 0 0 40px white, 0 0 60px gold; }
+}
+
+h2 {
+  font-size: 2.5em;
+  margin-top: 10px;
+  color: white;
+  text-shadow: 0 0 20px pink;
+}
+
+p {
+  font-size: 1.5em;
+  max-width: 700px;
+  margin: 30px auto;
+  line-height: 1.8em;
+}
+
+.heart {
+  position: absolute;
+  font-size: 22px;
+  animation: floatUp 6s linear infinite;
+}
+
+@keyframes floatUp {
+  0% { transform: translateY(100vh); opacity: 0; }
+  50% { opacity: 1; }
+  100% { transform: translateY(-10vh); opacity: 0; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+  <h1>Happy Valentine's Day ❤️</h1>
+  <h2>Raksha 💖</h2>
+
+  <p>
+    From the moment you entered my life, everything became more beautiful.
+    You are my happiness, my heartbeat, my forever love.
+  </p>
+</div>
+
+<script>
+for (let i = 0; i < 45; i++) {
+  let heart = document.createElement("div");
+  heart.innerHTML = "❤";
+  heart.className = "heart";
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.fontSize = (Math.random() * 25 + 18) + "px";
+  heart.style.animationDuration = (Math.random() * 3 + 4) + "s";
+  document.body.appendChild(heart);
+}
+</script>
+
+</body>
+</html>
